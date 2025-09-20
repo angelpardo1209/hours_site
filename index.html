@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: blueviolet;
+            font-family: Arial, Helvetica, sans-serif;
+
+            
+        }
+        header{
+            color: antiquewhite;
+            text-align: center;
+
+        }
+        section{
+            background-color: white;
+            border-radius: 10px;
+            font: arial;
+            text-align: center;
+            box-shadow: 3px 3px 10px black;
+            width: 300px;
+            padding: 10px;
+            margin: auto;
+
+        }
+        footer{
+            color: antiquewhite;
+            text-align: center;
+
+        }
+    </style>
+    <script>
+        function time(){
+
+ 
+        let msg = document.getElementById("msg")
+        let img = document.getElementById("imagem")
+        let data = new Date()
+        let hours = data.getHours()
+        let minutes = data.getMinutes()
+        
+        msg.innerHTML = `são exatamente ${hours}:${minutes} no seu horario`
+
+        if(hours >= 0 && hours < 12){
+            img.src = "pexels-melike-baran-407276327-33964501 (1).jpg"
+        }else if(hours >= 12 && hours < 18){
+            img.src = "pexels-marek-piwnicki-3907296-32654474 (7).jpg"
+        }else if(hours >= 18 && hours < 23)
+            img.src = "pexels-naveen-kumar-236010016-12308263.jpg"
+        }
+    </script>
+</head>
+<body onload="time()">
+    <header>
+        <h1>
+            qual e a sua hora?
+        </h1>
+    </header>
+    <section>
+        <div id="msg">
+            <p>testando</p>
+        </div>
+        <div id="img">
+            <img id="imagem" src="" alt="">
+        </div>
+    </section>
+    <footer>
+        <p>&copy; direitos do joao pedro</p>
+    </footer>
+</body>
+</html>
